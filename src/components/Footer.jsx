@@ -8,7 +8,7 @@ const Footer = () => {
     <footer className="bg-[#00AEEF] text-white pt-12">
       <div className="max-w-7xl mx-auto px-6">
 
-        {/* Top Section - Newsletter */}
+       
         <div
           className="relative w-full h-[500px] flex items-center justify-center"
           style={{
@@ -27,7 +27,7 @@ const Footer = () => {
               МЫ БУДЕМ РАДЫ ПРОКОНСУЛЬТИРОВАТЬ ВАС И ПОМОЧЬ С ПОДБОРОМ ОБОРУДОВАНИЯ
             </p>
 
-            {/* Form */}
+           
             <form className="mt-6 flex flex-col md:flex-row gap-3 justify-center">
               <input
                 type="text"
@@ -60,9 +60,9 @@ const Footer = () => {
         </div>
 
 
-        {/* Bottom Section */}
+      
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 border-t border-white/30 pt-10 pb-6">
-          {/* Catalog */}
+        
           <div>
             <h3 className="font-bold mb-3">КАТАЛОГ ТОВАРОВ</h3>
             <ul className="space-y-2 text-sm">
@@ -76,7 +76,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Information */}
+      
           <div>
             <h3 className="font-bold mb-3">ИНФОРМАЦИЯ</h3>
             <ul className="space-y-2 text-sm">
@@ -88,7 +88,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contacts */}
+       
           <div>
             <h3 className="font-bold mb-3">КОНТАКТЫ</h3>
             <ul className="space-y-2 text-sm">
@@ -97,7 +97,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Newsletter */}
+     
           <div>
             <h3 className="font-bold mb-3">ПОДПИСАТЬСЯ НА НОВОСТИ И АКЦИИ</h3>
             <form className="flex">
@@ -124,7 +124,7 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Bottom copyright */}
+     
         <div className="border-t border-white/30 mt-6 pt-4 text-center text-sm">
           © TRUE FITNESS
         </div>
