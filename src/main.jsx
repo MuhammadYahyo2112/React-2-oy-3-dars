@@ -9,6 +9,8 @@ import {
 import Home from './Pages/Home.jsx';
 import About from './Pages/About.jsx';
 import Contact from './Pages/Contact.jsx';
+import Gooo from './Pages/gooo.jsx';
+import Beshinchi from './Pages/Beshinchi.jsx';
 
 const router = createBrowserRouter([
   {
@@ -17,7 +19,10 @@ const router = createBrowserRouter([
     children: [
       { index: true, element: <Home /> },
       { path: "About", element: <About /> },
-      { path: "Contact", element: <Contact /> }
+      { path: "Contact", element: <Contact /> },
+      { path: "gooo", element: <Gooo/> },
+      { path: "Beshinchi", element: <Beshinchi/> }
+
     ]
   }
 ]);

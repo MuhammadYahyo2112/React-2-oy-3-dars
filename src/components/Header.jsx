@@ -1,5 +1,5 @@
 import React from 'react'
-import { NavLink } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import img from '../assets/imageHed.svg'
 
 const Header = () => {
@@ -17,35 +17,47 @@ const Header = () => {
 
       <ul className='flex items-center justify-center gap-[20px] mt-[50px]'>
         <li>
-          <NavLink 
-            to="/" 
-            className={({ isActive }) => 
-              isActive ? "text-blue-500 font-bold" : ""
-            }
+          <Link
+            to="/"
+            className="font-bold text-gray-800 hover:text-blue-500 transition-colors duration-300"
           >
             Home
-          </NavLink>
+          </Link>
         </li>
         <li>
-          <NavLink 
-            to="/About" 
-            className={({ isActive }) => 
-              isActive ? "text-blue-500 font-bold" : ""
-            }
+          <Link
+            to="/About"
+            className="font-bold text-gray-800 hover:text-blue-500 transition-colors duration-300"
           >
             About
-          </NavLink>
+          </Link>
         </li>
         <li>
-          <NavLink 
-            to="/Contact" 
-            className={({ isActive }) => 
-              isActive ? "text-blue-500 font-bold" : ""
-            }
+          <Link
+            to="/Contact"
+            className="font-bold text-gray-800 hover:text-blue-500 transition-colors duration-300"
           >
             Contact
-          </NavLink>
+          </Link>
         </li>
+         <li>
+          <Link
+            to="/gooo"
+            className="font-bold text-gray-800 hover:text-blue-500 transition-colors duration-300"
+          >
+            tortinchi
+          </Link>
+        </li> 
+           <li>
+          <Link
+            to="/Beshinchi"
+            className="font-bold text-gray-800 hover:text-blue-500 transition-colors duration-300"
+          >
+            Beshinci 
+          </Link>
+        </li> 
+        
+        
       </ul>
     </header>
   )

@@ -18,17 +18,11 @@ const Home = () => {
 
                
                 <div className="relative z-10 text-center text-white px-4">
-                   
-
-
-                   
                     <h2 className="text-2xl md:text-4xl font-bold leading-snug">
                         TRUE FITNESS – ПРЕМИУМ <br />
                         ТРЕНАЖЕРЫ ИЗ США
                     </h2>
                 </div>
-
-               
                 <div className="absolute bottom-0 left-0 right-0 bg-[#00AEEF] py-6 text-center">
                     <p className="text-white font-bold text-lg md:text-xl">
                         TRUE – ВЕДУЩИЙ МИРОВОЙ <br />
@@ -38,12 +32,12 @@ const Home = () => {
             </section>
             <section>
                 <div>
-                   <img className='w-full' src={img2} alt="" />
+                   
                 </div>
             </section>  
             <section>
                 <div className='flex items-center justify-center '>
-                    <img className='w-full' src={img3} alt="" />
+                    
                 </div>
             </section>
         </>
